@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="src/login.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="login-container">
+        <div class="image-area">
+            <img src="src/img/Perfil.jpg" alt="Imagem lateral" class="side-image">
+        </div>
+
+        <form id="login-form" class="form-box">
+            <h2>Login</h2>
+
+            <div class="form-group">
+                <input type="text" id="username" name="username" placeholder="Usuário" required>
+            </div>
+
+            <div class="form-group">
+                <input type="password" id="password" name="password" placeholder="Senha" required>
+            </div>
+
+            <button type="submit" class="btn">Entrar</button>
+
+            <p id="error-message"></p>
+        </form>
+        <script src="src/Login.js"></script>
+    </div>
+</body>
+</html>
