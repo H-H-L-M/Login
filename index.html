@@ -1,37 +1,71 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Protótipo de tela de login em HTML, CSS e JavaScript, com validação local e redirecionamento para o Carômetro.">
-    <title>Login — demonstração</title>
-    <link rel="stylesheet" href="src/login.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3fb">
+  <meta name="description" content="Demonstração de uma interface de login feita com HTML, CSS e JavaScript.">
+  <title>Login — demonstração</title>
+  <link rel="preload" as="image" href="src/img/Perfil.jpg">
+  <link rel="stylesheet" href="src/login.css">
+  <script src="src/Login.js" defer></script>
 </head>
 <body>
+  <main class="page-shell">
+    <section class="login-card" aria-label="Demonstração de login">
+      <aside class="brand-panel">
+        <a class="brand" href="#inicio" aria-label="Página inicial da demonstração">
+          <img src="src/img/Logo.jpg" alt="" width="46" height="46">
+          <span>HHL<span class="brand-dot">.</span></span>
+        </a>
+        <div class="brand-copy" id="inicio">
+          <span class="eyebrow">CLARO · LEVE · DEMONSTRAÇÃO</span>
+          <h1>Seu espaço<br>começa aqui.</h1>
+          <p>Uma experiência de acesso clara, feita para você.</p>
+        </div>
+        <img class="portrait" src="src/img/Perfil.jpg" alt="Ilustração de perfil" width="230" height="230">
+        <p class="panel-note">Esta tela é apenas uma demonstração.</p>
+      </aside>
 
-    <div class="background"></div>
-
-    <div class="login-container">
-        <div class="image-area">
-            <img src="src/img/Perfil.jpg" alt="Imagem lateral" class="side-image">
+      <div class="form-panel">
+        <div class="form-heading">
+          <span class="demo-tag"><span aria-hidden="true"></span> MODO DEMONSTRAÇÃO</span>
+          <h2>Bem-vindo de volta</h2>
+          <p>Entre com os dados de demonstração para continuar.</p>
         </div>
 
-        <form id="login-form" class="form-box">
-            <h2>Login</h2>
-
-            <div class="form-group">
-                <input type="text" id="username" name="username" placeholder="Usuário" required>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="username">Usuário</label>
+            <div class="input-wrap">
+              <span class="field-icon" aria-hidden="true">＠</span>
+              <input type="text" id="username" name="username" placeholder="Digite seu usuário" autocomplete="username" required>
             </div>
-
-            <div class="form-group">
-                <input type="password" id="password" name="password" placeholder="Senha" required>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="password">Senha</label>
+              <span id="caps-hint" class="caps-hint" hidden>Caps Lock ativado</span>
             </div>
+            <div class="input-wrap">
+              <span class="field-icon lock-icon" aria-hidden="true">●</span>
+              <input type="password" id="password" name="password" placeholder="Digite sua senha" autocomplete="current-password" required>
+              <button class="reveal-button" type="button" id="toggle-password" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+            </div>
+          </div>
 
-            <button type="submit" class="btn">Entrar</button>
-
-            <p id="error-message"></p>
+          <button class="submit-button" type="submit">Entrar <span aria-hidden="true">→</span></button>
+          <p id="error-message" class="status-message" role="status" aria-live="polite"></p>
         </form>
-        <script src="src/Login.js"></script>
-    </div>
+
+        <div class="demo-credentials">
+          <span class="credential-icon" aria-hidden="true">i</span>
+          <p><strong>Acesso de demonstração</strong><br>Usuário <code>admin</code> <span aria-hidden="true">·</span> Senha <code>123</code></p>
+        </div>
+        <p class="privacy-note">Protótipo local: nenhum dado é enviado ou salvo.</p>
+      </div>
+    </section>
+    <footer class="page-footer">Projeto demonstrativo <span aria-hidden="true">•</span> HTML, CSS e JavaScript</footer>
+  </main>
 </body>
 </html>
