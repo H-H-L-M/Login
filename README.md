@@ -1,6 +1,6 @@
-# Login — demonstração
+# Tela de acesso — demonstração
 
-Uma interface de login responsiva, construída com HTML, CSS e JavaScript. O projeto apresenta um formulário acessível, opção para mostrar a senha, aviso de Caps Lock e retorno visual para entradas válidas ou incorretas.
+Uma tela de acesso responsiva, construída com HTML, CSS e JavaScript. O projeto apresenta um formulário acessível, opção para mostrar a senha, aviso quando a tecla de maiúsculas está ativada e retorno visual para entradas válidas ou incorretas.
 
 ## Abrir
 
